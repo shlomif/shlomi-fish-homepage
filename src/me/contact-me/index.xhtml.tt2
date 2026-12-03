@@ -83,7 +83,12 @@ smartphone was stolen.
 <dt>Homepage:</dt>
 <dd>[% INCLUDE url_body_link href = "http://www.shlomifish.org/", %]</dd>
 <dt>E-mail:</dt>
-<dd>[% INCLUDE main_email_mailto %]</dd>
+<dd>
+[% INCLUDE main_email_mailto %]
+[% " " %] as well as [% " " %]
+[% INCLUDE mailto_link_to_self email = "shlomif@gmail.com"
+%]
+</dd>
 <dt>Name in Hebrew:</dt>
 <dd>שלומי פיש</dd>
 <dt>Instant Messaging:</dt>

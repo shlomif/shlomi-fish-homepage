@@ -120,8 +120,12 @@ def generate(output_path, is_act):
     def gen_steps(arr):
         steps = []
         for command in data[arr]:
-            if command == 'systemctl --user start dbus' or \
-                    command.startswith('export DBUS_'):
+            if command == 'systemctl --user start dbus':
+                outcmd = ("pip install pipenv && "
+                          "pipenv install --deploy --system")
+                steps.append({"run": local_lib_shim + outcmd})
+                continue
+            if command.startswith('export DBUS_'):
                 continue
             command = re.sub(
                 "\\.travis\\.bash",

@@ -21,7 +21,7 @@ jobs:
         -   run: . bin/CI-testing/common-env-shim.sh ; . .ci-github-actions.bash --cmd
                 before_install
         -   run: . bin/CI-testing/common-env-shim.sh ; git clone https://github.com/vim/vim
-                && ( cd vim && git checkout v8.2.2918 && ./configure --with-features=huge
+                && ( cd vim && git checkout v9.2.1470 && ./configure --with-features=huge
                 && make && sudo make install ) && rm -fr vim
         -   run: . bin/CI-testing/common-env-shim.sh ; sudo add-apt-repository -y
                 ppa:inkscape.dev/stable
@@ -46,19 +46,24 @@ jobs:
         -   name: xvfb-headless tests 4
             uses: GabrielBB/xvfb-action@v1
             with:
+                run: bash -ex -c ". bin/CI-testing/common-env-shim.sh ; pip install
+                    pipenv && pipenv install --deploy --system"
+        -   name: xvfb-headless tests 5
+            uses: GabrielBB/xvfb-action@v1
+            with:
                 run: bash -ex -c ". bin/CI-testing/common-env-shim.sh ; export XML_CATALOG_FILES=\"/etc/xml/catalog
                     \$HOME/markup-validator/htdocs/sgml-lib/catalog.xml\""
-        -   name: xvfb-headless tests 5
+        -   name: xvfb-headless tests 6
             uses: GabrielBB/xvfb-action@v1
             with:
                 run: bash -ex -c ". bin/CI-testing/common-env-shim.sh ; TIDYALL_DATA_DIR=\"\$HOME/tidyall_d\"
                     bash -x bin/run-ci-build.bash"
-        -   name: xvfb-headless tests 6
+        -   name: xvfb-headless tests 7
             uses: GabrielBB/xvfb-action@v1
             with:
                 run: bash -ex -c ". bin/CI-testing/common-env-shim.sh ; tar -caf site-dest.tar.xz
                     dest/"
-        -   name: xvfb-headless tests 7
+        -   name: xvfb-headless tests 8
             uses: GabrielBB/xvfb-action@v1
             with:
                 run: bash -ex -c ". bin/CI-testing/common-env-shim.sh ; set +x"

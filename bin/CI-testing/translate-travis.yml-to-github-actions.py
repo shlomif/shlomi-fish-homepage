@@ -120,9 +120,19 @@ def generate(output_path, is_act):
     def gen_steps(arr):
         steps = []
         for command in data[arr]:
-            if command == 'systemctl --user start dbus' or \
-                    command.startswith('export DBUS_'):
+            if command == 'systemctl --user start dbus':
+                outcmd = ("pip install pipenv && "
+                          "pipenv install --deploy --system")
+                steps.append({"run": local_lib_shim + outcmd})
                 continue
+            if command.startswith('export DBUS_'):
+                continue
+            if command.startswith('git clone'):
+                assert ('vim/vim' in command)
+                command = ('git clone https://github.com/vim/vim && '
+                           '( cd vim && git checkout v9.2.1470 && '
+                           './configure --with-features=huge && make && '
+                           'sudo make install ) && rm -fr vim')
             command = re.sub(
                 "\\.travis\\.bash",
                 CIFN,

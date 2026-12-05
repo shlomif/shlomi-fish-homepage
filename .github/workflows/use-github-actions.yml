@@ -21,7 +21,7 @@ jobs:
         -   run: . bin/CI-testing/common-env-shim.sh ; . .ci-github-actions.bash --cmd
                 before_install
         -   run: . bin/CI-testing/common-env-shim.sh ; git clone https://github.com/vim/vim
-                && ( cd vim && git checkout v8.2.2918 && ./configure --with-features=huge
+                && ( cd vim && git checkout v9.2.1470 && ./configure --with-features=huge
                 && make && sudo make install ) && rm -fr vim
         -   run: . bin/CI-testing/common-env-shim.sh ; sudo add-apt-repository -y
                 ppa:inkscape.dev/stable

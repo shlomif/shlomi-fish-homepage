@@ -127,6 +127,12 @@ def generate(output_path, is_act):
                 continue
             if command.startswith('export DBUS_'):
                 continue
+            if command.startswith('git clone'):
+                assert ('vim/vim' in command)
+                command = ('git clone https://github.com/vim/vim && '
+                           '( cd vim && git checkout v9.2.1470 && '
+                           './configure --with-features=huge && make && '
+                           'sudo make install ) && rm -fr vim')
             command = re.sub(
                 "\\.travis\\.bash",
                 CIFN,

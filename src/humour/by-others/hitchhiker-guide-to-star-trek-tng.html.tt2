@@ -1,21 +1,20 @@
-[% PROCESS "pages/t2/humour/by_others_hhgg_st_tng.tt2" %]
+[%- PROCESS "pages/t2/humour/by_others_hhgg_st_tng.tt2" -%]
 [%- SET title = "The Hitchhiker's Guide to Star Trek - The Next Generation" -%]
 [%- SET desc = "Copy of David T. Lu’s and Mickey McCarter's parodical screenplay crossing “The Hitchhiker’s Guide to the Galaxy” and “Star Trek: The Next Generation” here." -%]
 
-
 [%- WRAPPER wrap_html -%]
 
-[% INCLUDE hhgg_st_tng__about_sect hhgg_html = "0" %]
+[%- INCLUDE hhgg_st_tng__about_sect hhgg_html = "0" -%]
 
-[% WRAPPER h2_section href = "hitchhiker-guide-to-star-trek-tng.txt" id = "link-to-text" title = "Link to Text" %]
+[%- WRAPPER h2_section href = "hitchhiker-guide-to-star-trek-tng.txt" id = "link-to-text" title = "Link to Text" -%]
 
 <p>
 The original, mostly unmodified version of the text, as mirrored from elsewhere.
 </p>
 
-[% END %]
+[%- END -%]
 
-[% WRAPPER h2_section id = "htmlised-ver" title = "HTMLised Version" href = "hitchhiker-guide-to-star-trek-tng-htmlised.html" %]
+[%- WRAPPER h2_section href = "hitchhiker-guide-to-star-trek-tng-htmlised.html" id = "htmlised-ver" title = "HTMLised Version" -%]
 
 <p>
 An HTML version of the screenplay, as rendered by
@@ -34,6 +33,6 @@ Tweaked Screenplay-Text screenplay</a>
 </li>
 </ul>
 
-[% END %]
+[%- END -%]
 
-[% END %]
+[%- END -%]

@@ -748,7 +748,7 @@
             </para>
             <para>
                 If your employees are productive, you should not really be
-                concerned what they are doing on their work time.
+                concerned about what they are doing on their work time.
                 <footnote xml:id="eric-sink-scrabble" label="EricSink">
                     <para>
                         Eric Sink wrote <link xlink:href="http://www.ericsink.com/entries/scrabble_1994.html">a
@@ -777,7 +777,7 @@
                 <emphasis role="bold">Boring</emphasis>.
             </para>
             <para>
-                Your job ad need to stand out. Take <link
+                Your job ad needs to stand out. Take <link
                     xlink:href="http://groups.google.com/group/israelrb/browse_frm/thread/bb11cf1c3ed8e221">this job ad that was posted to the Israeli Ruby mailing
                     list</link> for an excellent example:
             </para>
@@ -843,19 +843,19 @@
                 <footnote xml:id="linux-systems" label="LinuxSystemsProgramming">
 
                     <para>
-                        For example, I have a lot of experience working on Linux
+                    For example, I have a lot of experience working on Linux
                     and developing for it, with Perl and doing mostly
                     Algorithms and Text Processing in C. Recently, however I
                     got a job as a developer for a Linux Server-side C/C++
                     application (dealing with sockets, processes, threads,
-                    Unicode and other such advanced problems). While I made a
+                    Unicode and other advanced mechanisms). While I made a
                     lot of progress, I noticed that I often got stuck on many
-                    problems, for which I had no idea how to easily resolve. In
+                    problems, which I had no idea how to easily resolve. In
                     this case, my co-worker who had more experience than
                     me in this area, could often help me more.
+                    </para>
+                    </footnote>
             </para>
-        </footnote>
-        </para>
 
             <para>
                 However, as long as you have someone with enough experience,
@@ -1100,7 +1100,7 @@
                     There are many types of refactoring: grand refactoring
                     sessions (= what Joel describes), continuous refactoring
                     (refactoring as you go), “just-in-time refactoring”
-                    (refactoring enough to achieve a certain task), etc.
+                    (refactoring just enough to achieve a certain aim), etc.
                 </para>
                 <para>
                     But refactoring <emphasis role="bold">is</emphasis>
@@ -1200,7 +1200,7 @@ function create_employee(params)
                         xlink:href="http://c2.com/cgi/wiki?ExtractMethod">method
                         extraction</link> will make the intention of
                         the code self-documenting (as the method will have
-                        a meaningful name) and much more robust for future
+                        a meaningful name), and much more robust for future
                         changes than adding a comment.
                         </para>
                         <para>
@@ -1270,7 +1270,7 @@ function create_employee(params)
                 Many workplaces seem to think that it is a good idea
                 to make sure every developer is limited to a certain aspect
                 of the development process, and will specialise exclusively
-                in it. Taken to extreme, however, such a trend is very
+                in it. Taken to extreme, however, such a trend is
                 dangerous.
             </para>
             <para>
@@ -1279,7 +1279,7 @@ function create_employee(params)
                 benefit from a change of scenery. And naturally, <link
                     xlink:href="http://en.wikipedia.org/wiki/Code_review">reviewing
                     someone else’s code</link>, and criticising it, is also
-                always beneficial.
+                beneficial.
             </para>
             <para>
                 Therefore, you should make sure that your workers don’t
@@ -1332,9 +1332,9 @@ function create_employee(params)
                 feature, and it seems to be important enough, give a priority
                 to implementing it. As a developer from Mercury Interactive (Now part of HP)
                 <link xlink:href="http://tech.groups.yahoo.com/group/hackers-il/message/2751">noted</link>
-                usually the features requested by the customers, are the
+                that usually the features requested by the customers, are the
                 ones that will yield the largest amount of newer customers,
-                not-to-mention will allow keeping customers, if they are
+                and not-to-mention will allow keeping customers, if they are
                 paying for upgrades or as a “software-as-a-service” model.
             </para>
             <para>
@@ -1385,7 +1385,7 @@ function create_employee(params)
                 a market where there isn’t a clear winner (e.g:
                 <link xlink:href="http://xwinman.org/">window
                     managers and desktop environments for Unix</link>,
-                Bug trackers, text editors, etc.)
+                Bug trackers, or text editors).
             </para>
 
             <para>
@@ -1479,7 +1479,7 @@ function create_employee(params)
                         <link xlink:href="http://www.amazon.com/exec/obidos/ASIN/0465067107/ref=nosim/shlomifishhom-20/">The Design of Everyday Things</link> - this
                         book is a must read to everyone doing user-interface
                         design. It explains how frustrating it is to use many
-                        everyday  objects (and, by inflection, software and
+                        everyday objects (and, by inflection, software and
                         software devices), and how to design them right.
                     </para>
                 </listitem>
@@ -1529,7 +1529,7 @@ function create_employee(params)
                 <title>Read Success and Failure Stories</title>
             </info>
             <para>
-                One of the many quotes featured at the signature
+                One of the quotes featured at the signature
                 of a friend of mine is <quote>Learn from mistakes of others;
                     you won’t live long enough to make them all
                     yourself</quote>. It is important to
@@ -1700,7 +1700,7 @@ function create_employee(params)
                     xlink:href="http://www.onlamp.com/pub/a/onlamp/2004/04/08/disaster_recovery.html">Robert
                     Jones’ OnLAMP.com
                     article on “Planning for Disaster Recovery on LAMP Systems”</link>, and
-                What Joel Spolsky says in <link
+                what Joel Spolsky says in <link
                     xlink:href="http://www.joelonsoftware.com/articles/fog0000000043.html">the
                     Joel Test</link> about “Making a build in one step”, and about having daily builds.
             </para>
@@ -1789,7 +1789,7 @@ function create_employee(params)
                 </para>
                 <para>
                     You should make sure you have the capability to isolate,
-                    report and possibly send a fix to such a technological
+                    report, and possibly send a fix, to such a technological
                     problem, and get a prompt fix. This often depends on
                     having good support from the technology vendor or
                     developer.

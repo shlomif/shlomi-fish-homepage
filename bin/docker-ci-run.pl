@@ -435,6 +435,10 @@ $cpan_install_cmd Carp::Always Class::XSAccessor GD Getopt::Long IO::All Image::
 $cpan_install_cmd Class::XSAccessor Config::IniFiles HTML::Links::Localize
 sudo bash -c "$setup_script_cmd ; $cpan_install_cmd @cpan_deps"
 sudo $cpan_install_cmd https://salsa.debian.org/reproducible-builds/strip-nondeterminism.git
+if false
+then
+    export PERL5OPT="\$PERL5OPT -MCarp::Always";
+fi
 cd ~/source
 pwd
 ls -l

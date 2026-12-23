@@ -79,7 +79,7 @@ then
     # For various sites
     cpanm --notest HTML::Toc XML::Feed
     deps-app plinst --notest -i bin/common-required-deps.yml -i bin/required-modules.yml
-    sudo gem install asciidoctor compass compass-blueprint rexml
+    sudo gem install asciidoctor rexml
     PATH="$HOME/bin:$PATH"
     ( cd .. && git clone https://github.com/thewml/wml-extended-apis.git && cd wml-extended-apis/xhtml/1.x && bash Install.bash )
     ( cd .. && git clone https://github.com/thewml/latemp.git && cd latemp/support-headers && perl install.pl )

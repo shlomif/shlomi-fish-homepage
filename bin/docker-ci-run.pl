@@ -105,14 +105,11 @@ EOF
                     libxml2-dev
                     libxml2-utils
                     libxslt1-dev
-                    lynx
                     perl
                     pysassc
-                    python3
                     python3-all
                     python3-dev
                     python3-venv
-                    python3-virtualenv
                     ruby-dev
                     ruby-rspec
                     silversearcher-ag
@@ -120,7 +117,6 @@ EOF
                     vim
                     xsltproc
                     xz-utils
-                    zip
                     /,
             ],
         }
@@ -164,7 +160,6 @@ EOF
                     perl-XML-Parser
                     perl-generators
                     primesieve-devel
-                    python3
                     python3-devel
                     python3-inkex
                     python3-libsass
@@ -175,7 +170,6 @@ EOF
                     sgml-common
                     the_silver_searcher
                     vim
-                    virtualenv
                     which
                     xhtml1-dtds
                     xz
@@ -220,8 +214,10 @@ sub run_config
         );
     }
 
+    my %unique;
     my @deps = (
-        sort { $a cmp $b } (
+        sort { $a cmp $b }
+        map  { $unique{$_}++ ? ( die "dup [ $_ ]" ) : $_ } (
             qw/
                 cmake
                 cmake-data

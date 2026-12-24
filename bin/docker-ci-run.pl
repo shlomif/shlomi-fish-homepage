@@ -93,8 +93,6 @@ EOF
                     libdbd-sqlite3-perl
                     libexpat1-dev
                     libgd-dev
-                    libgdbm-compat-dev
-                    libgdbm-dev
                     libgmp-dev
                     libhunspell-dev
                     libncurses-dev
@@ -141,7 +139,6 @@ EOF
                     docbook-style-xsl
                     docbook5-style-xsl
                     gd-devel
-                    gdbm-devel
                     gmp-devel
                     hspell-devel
                     html401-dtds

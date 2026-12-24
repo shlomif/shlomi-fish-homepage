@@ -100,7 +100,6 @@ EOF
                     libncurses-dev
                     libpcre2-dev
                     libperl-dev
-                    libprimesieve-dev
                     libpython3-dev
                     libxml2-dev
                     libxml2-utils
@@ -159,7 +158,6 @@ EOF
                     perl-Text-Hunspell
                     perl-XML-Parser
                     perl-generators
-                    primesieve-devel
                     python3-devel
                     python3-inkex
                     python3-libsass
@@ -236,7 +234,6 @@ sub run_config
                 nodejs
                 npm
                 optipng
-                primesieve
                 pypy3
                 python3
                 python3-cookiecutter
@@ -337,14 +334,23 @@ sub run_config
                 ]
             }
         );
-        $obj->do_system(
+        if (0)
+        {
+            foreach my $d (qx&find lib -name .git&)
             {
-                cmd => [
+            }
+        }
+        else
+        {
+            $obj->do_system(
+                {
+                    cmd => [
 qq#find lib -name .git | xargs dirname | perl -lnE 'system(qq[d=../temp-git/\$_ ; if test -d \\\$d ; then exit 0 ; fi ; mkdir -p `dirname \\\$d` ;cp -a \$_/ ../temp-git/\$_]);'
 #,
-                ]
-            }
-        );
+                    ]
+                }
+            );
+        }
 
         $obj->docker(
             {

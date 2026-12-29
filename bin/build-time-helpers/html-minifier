@@ -12,4 +12,4 @@ use warnings;
 use 5.014;
 use autodie;
 
-exec("html-minifier-next", @ARGV);
+exec( "npx", "html-minifier", @ARGV );
